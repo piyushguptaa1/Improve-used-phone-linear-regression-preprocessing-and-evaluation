@@ -1,0 +1,35 @@
+brand,age_months,ram_gb,storage_gb,condition,has_box,has_bill,performance,price_rs
+apple,16,6,128,like_new,no,no,flagship,44500
+samsung,1,4,128,like_new,no,no,budget,17500
+oppo,1,6,256,like_new,no,yes,mid-range,22500
+iqoo,4,8,256,good,no,no,flagship,45000
+oppo,1,4,128,like_new,no,no,budget,14500
+realme,10,8,256,like_new,yes,yes,upper-mid range,24000
+vivo,24,8,128,like_new,no,no,mid-range,11500
+apple,109,3,64,fair,no,no,upper-mid range,11000
+xiaomi,86,4,64,fair,no,no,budget,5000
+oneplus,44,8,128,like_new,yes,yes,upper-mid range,13890
+apple,39,8,256,good,no,no,flagship,64999
+oneplus,87,8,128,good,no,yes,upper-mid range,7900
+realme,77,6,64,like_new,no,no,mid-range,5500
+oppo,50,3,64,fair,no,no,budget,5500
+vivo,51,4,64,like_new,no,no,budget,6000
+realme,51,4,64,good,no,no,budget,5999
+apple,51,6,256,good,yes,no,flagship,49999
+vivo,96,3,64,fair,no,no,budget,2800
+samsung,70,4,64,fair,no,no,budget,3800
+vivo,83,8,128,fair,no,no,upper-mid range,4444
+xiaomi,76,4,64,good,no,no,budget,4100
+infinix,70,2,32,fair,no,no,budget,2800
+samsung,101,4,64,fair,yes,no,budget,3500
+vivo,76,4,64,good,no,no,budget,4800
+samsung,87,4,64,good,no,no,budget,3800
+samsung,103,4,64,fair,no,no,budget,3500
+vivo,64,4,64,fair,no,no,budget,4500
+vivo,71,3,32,fair,no,no,budget,4000
+realme,57,4,64,good,no,no,budget,4800
+apple,123,2,32,fair,yes,no,mid-range,4800
+vivo,71,3,64,like_new,no,no,budget,6000
+infinix,78,4,64,fair,no,no,budget,5500
+apple,123,2,128,fair,no,no,mid-range,5500
+oppo,56,8,128,fair,no,no,upper-mid range,5000
